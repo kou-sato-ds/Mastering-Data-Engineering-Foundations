@@ -45,7 +45,7 @@ CONCERN_MAP = {
     'backfill': [103, 129, 146, 165],
     'schema_evolution': [105, 136, 154, 169],
     'incremental': [106, 125, 144],
-    'modeling': [107, 124, 140, 153],
+    'modeling': [107, 124, 140, 153, 170],
     'lineage': [114, 130, 147, 164],
 }
 
